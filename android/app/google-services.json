@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "23545768628",
+    "firebase_url": "https://greenhousesmartech-9bb33-default-rtdb.firebaseio.com",
+    "project_id": "greenhousesmartech-9bb33",
+    "storage_bucket": "greenhousesmartech-9bb33.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:23545768628:android:0fdf0459c4b42bfb3c85e1",
+        "android_client_info": {
+          "package_name": "com.example.greenhouse_smartech_enterprise"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJifZ95BxIcHka4fMOorzrwOctqDFn_sc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
